@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+}
+
+main {
+  background-color: hsl(66, 77%, 88%);
+  display: grid;
+  place-items: center;
+  height: 100vh;
+}
+
+.grid-container {
+  height: 500px;
+  /* width: 800px; */
+  /* max-width: 100%; */
+  display: grid;
+  grid-template-columns: repeat(2, minmax(300px, 1fr));
+  border-radius: 12px 0 12px 0;
+}
+
+.grid-container {
+  background: white; /* card-like background */
+  border-radius: 16px; /* soft rounded corners */
+  overflow: hidden;
+}
+
+.intro {
+  background-color: hsl(204, 43%, 93%);
+  grid-column: 1/-1;
+  background-color: white;
+  justify-content: center;
+  align-content: center;
+  margin-left: 30px;
+  margin-right: 30px;
+}
+
+.intro h2 {
+  color: hsl(179, 62%, 43%);
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+.intro h3 {
+  color: hsl(71, 73%, 54%);
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.intro p {
+  margin-top: 30px;
+  margin-bottom: 20px;
+  color: lightgrey;
+  font-size: 15px;
+}
+
+.price p {
+  display: inline-block;
+}
+
+.subscription {
+  background-color: hsl(179, 62%, 43%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  color: white;
+}
+
+.subscription h3 {
+  font-size: 18px;
+  opacity: 0.9;
+}
+.subscription #perM {
+  color: rgb(26, 98, 98);
+}
+.subscription #price {
+  font-size: 23px;
+  opacity: 0.8;
+}
+.subscription .info {
+  font-size: 13px;
+  opacity: 0.8;
+}
+.subscription .btn-signup {
+  padding: 15px 80px;
+  font-size: 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: hsl(71, 73%, 54%);
+  color: white;
+}
+.outro {
+  background-color: hsl(178, 37%, 59%);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+/* .intro {
+  background-color: hsl(204, 43%, 93%);
+} */
+.outro h4 {
+  font-size: 16px;
+  margin-left: 30px;
+}
+.infoContent {
+  color: rgb(26, 98, 98);
+  opacity: 0.7;
+  margin-left: 30px;
+}
+.infoContent p {
+  margin-bottom: 2px;
+}
